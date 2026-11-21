@@ -41,6 +41,17 @@ I keep servers, mail gateways and networks running, and when I catch myself doin
 | **[goQR](https://github.com/erencanucarr/goQR)** | QR code generator written in Go. | Go |
 | **[logsys](https://github.com/erencanucarr/logsys)** | A small logging system for Node.js. | JS |
 
+## 🧩 Obsidian Plugins
+
+My notes are where my runbooks live, so I made Obsidian work like the rest of my toolbox. All four are in the Obsidian community directory and work well together.
+
+| Plugin | What it does | Get it |
+| --- | --- | --- |
+| **[ecu-terminal](https://github.com/erencanucarr/ecu-terminal)** | A real terminal inside Obsidian: split panes, notifications when long commands finish, and command output straight into your notes. macOS, Windows and Linux. | [Install](https://community.obsidian.md/plugins/ecu-terminal) |
+| **[ecu-codekit](https://github.com/erencanucarr/ecu-codekit)** | Paste code and it lands in the right code block. Run commands from a note in the terminal, edit code files with highlighting and preview HTML side by side. | [Install](https://community.obsidian.md/plugins/ecu-codekit) |
+| **[ecu-kube](https://github.com/erencanucarr/ecu-kube)** | Checks the YAML and Kubernetes manifests in your notes as you write them, and fixes typos, wrong types and removed APIs in one click. | [Install](https://community.obsidian.md/plugins/ecu-kube) |
+| **[ecu-newtab](https://github.com/erencanucarr/ecu-newtab)** | A new tab that is actually useful: search, recently edited notes, bookmarks and your recent terminal commands. | [Install](https://community.obsidian.md/plugins/ecu-newtab) |
+
 ## ✍️ Latest writing
 
 - **[On Over-Engineering](https://erencan.me/writing/on-over-engineering)**: why the simplest thing that works is usually the right thing. *(oct 2026)*
