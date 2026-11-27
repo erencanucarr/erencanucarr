@@ -43,7 +43,7 @@ I keep servers, mail gateways and networks running, and when I catch myself doin
 
 ## 🧩 Obsidian Plugins
 
-My notes are where my runbooks live, so I made Obsidian work like the rest of my toolbox. All four are in the Obsidian community directory and work well together.
+My notes are where my runbooks live, so I made Obsidian work like the rest of my toolbox. They work well together, and all but the newest, ecu-claude, are already in the Obsidian community directory.
 
 | Plugin | What it does | Get it |
 | --- | --- | --- |
@@ -51,6 +51,7 @@ My notes are where my runbooks live, so I made Obsidian work like the rest of my
 | **[ecu-codekit](https://github.com/erencanucarr/ecu-codekit)** | Paste code and it lands in the right code block. Run commands from a note in the terminal, edit code files with highlighting and preview HTML side by side. | [Install](https://community.obsidian.md/plugins/ecu-codekit) |
 | **[ecu-kube](https://github.com/erencanucarr/ecu-kube)** | Checks the YAML and Kubernetes manifests in your notes as you write them, and fixes typos, wrong types and removed APIs in one click. | [Install](https://community.obsidian.md/plugins/ecu-kube) |
 | **[ecu-newtab](https://github.com/erencanucarr/ecu-newtab)** | A new tab that is actually useful: search, recently edited notes, bookmarks and your recent terminal commands. | [Install](https://community.obsidian.md/plugins/ecu-newtab) |
+| **[ecu-claude](https://github.com/erencanucarr/ecu-claude)** | Claude next to your notes: open Claude Code in a side terminal, or chat with your own API key. Ask about the current note or selection and let it write code into your notes, with every change shown for approval. | [Release](https://github.com/erencanucarr/ecu-claude/releases/latest) |
 
 ## ✍️ Latest writing
 
