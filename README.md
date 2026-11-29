@@ -1,51 +1,42 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Eren Can, system & platform engineer. Think simple and do it." width="100%">
+</picture>
+
 <div align="center">
 
-# Eren Can
-
-**System & Platform Engineer** · open-source tinkerer · Ankara, Turkey
-
-*think simple and do it.*
-
-[![Website](https://img.shields.io/badge/erencan.me-1a1b26?style=flat-square&logo=googlechrome&logoColor=white)](https://erencan.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1b26?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/erencanucar)
-[![Email](https://img.shields.io/badge/hi@erencan.me-1a1b26?style=flat-square&logo=maildotru&logoColor=white)](mailto:hi@erencan.me)
-[![RSS](https://img.shields.io/badge/RSS-1a1b26?style=flat-square&logo=rss&logoColor=white)](https://erencan.me/index.xml)
+[![Website](https://img.shields.io/badge/erencan.me-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://erencan.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/erencanucar)
+[![Email](https://img.shields.io/badge/hi@erencan.me-000000?style=flat-square&logo=maildotru&logoColor=white)](mailto:hi@erencan.me)
+[![RSS](https://img.shields.io/badge/RSS-000000?style=flat-square&logo=rss&logoColor=white)](https://erencan.me/index.xml)
 
 </div>
 
----
-
-```console
-$ whoami
-eren can, system & platform engineer @ LocalUS (since aug 2026)
-
-$ cat interests.txt
-privacy · open source · distributed systems · self-hosting · automation
-
-$ echo $MOTTO
-think simple and do it.
-```
 
 I keep servers, mail gateways and networks running, and when I catch myself doing the same task twice, I turn it into a tool. Most of those tools end up here as open source on GitHub. I write about the problems behind them at **[erencan.me](https://erencan.me)**.
 
-## 🛠️ Things I've built
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/built-dark.svg">
+  <img src="assets/built-light.svg" alt="Things I've built" width="100%">
+</picture>
 
 | Project | What it does | Stack |
 | --- | --- | --- |
 | **[Prune](https://github.com/erencanucarr/prune)** | Strips tracking parameters from links before they leave your browser. A Manifest V3 successor to ClearURLs, with [self-hosted rules](https://github.com/erencanucarr/prune-rules). | JS · Python |
 | **[WHOIZ](https://whoiz.tr)** | A WHOIS system. Query everything. | Web |
 | **[HellSync](https://github.com/erencanucarr/Hell-Sync)** | Self-hosted bookmark & history sync for Chromium browsers: your server, your data, with backups. | JS · PHP |
-| **[IPAM](https://github.com/erencanucarr/ipam)** | A modern, secure and lightweight IP address management system. | PHP |
 | **[Ramnesia](https://github.com/erencanucarr/ramnesia)** | Chrome extension that puts idle tabs to sleep on your rules (per-site timers, locks, RAM-pressure mode) and shows how much memory you got back. | JS |
 | **[DNSRator](https://github.com/erencanucarr/dnsrator)** | DNS lookup extension for Chrome ([Firefox build](https://github.com/erencanucarr/dnsrator-firefox)). | JS |
 | **[Server IP](https://github.com/erencanucarr/serverip)** | Chrome extension that shows the server IP (or your alias for it) of the site you are on. | JS |
 | **[converter](https://github.com/erencanucarr/converter)** | CSV ⇄ JSON ⇄ XML conversion in Go, standard library only. | Go |
 | **[goQR](https://github.com/erencanucarr/goQR)** | QR code generator written in Go. | Go |
-| **[logsys](https://github.com/erencanucarr/logsys)** | A small logging system for Node.js. | JS |
 
-## 🧩 Obsidian Plugins
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/obsidian-dark.svg">
+  <img src="assets/obsidian-light.svg" alt="Obsidian" width="100%">
+</picture>
 
-My notes are where my runbooks live, so I made Obsidian work like the rest of my toolbox. They work well together, and all but the newest, ecu-ai, are already in the Obsidian community directory.
+My notes are where my runbooks live, so I made Obsidian work like the rest of my toolbox. They work well together; most are in the Obsidian community directory, and the newest are on their GitHub releases until they get there.
 
 | Plugin | What it does | Get it |
 | --- | --- | --- |
@@ -53,9 +44,22 @@ My notes are where my runbooks live, so I made Obsidian work like the rest of my
 | **[ecu-codekit](https://github.com/erencanucarr/ecu-codekit)** | Paste code and it lands in the right code block. Run commands from a note in the terminal, edit code files with highlighting and preview HTML side by side. | [Install](https://community.obsidian.md/plugins/ecu-codekit) |
 | **[ecu-kube](https://github.com/erencanucarr/ecu-kube)** | Checks the YAML and Kubernetes manifests in your notes as you write them, and fixes typos, wrong types and removed APIs in one click. | [Install](https://community.obsidian.md/plugins/ecu-kube) |
 | **[ecu-newtab](https://github.com/erencanucarr/ecu-newtab)** | A new tab that is actually useful: search, recently edited notes, bookmarks and your recent terminal commands. | [Install](https://community.obsidian.md/plugins/ecu-newtab) |
+| **[ecu-gitgraph](https://github.com/erencanucarr/ecu-gitgraph)** | A Git graph like the one in VS Code: branches, merges, tags and the commits you haven't pushed yet, with diffs, for the vault and any repository on your computer. | [Install](https://community.obsidian.md/plugins/ecu-gitgraph) |
 | **[ecu-ai](https://github.com/erencanucarr/ecu-ai)** | Claude Code, Codex, Gemini CLI and other AI agents in a sidebar terminal: several tabs, right-click a folder to open an agent there, send notes or selections to it. Or chat with Claude using an API key. | [Release](https://github.com/erencanucarr/ecu-ai/releases/latest) |
+| **[ecu-highlight](https://github.com/erencanucarr/ecu-highlight)** | Highlights in colours that mean something (important, question, idea, source…), a colour menu on selection, and a panel that lists them for a note or the whole vault. Reads Highlightr's markup too. | [Release](https://github.com/erencanucarr/ecu-highlight/releases/latest) |
+| **[ecu-tables](https://github.com/erencanucarr/ecu-tables)** | Paste from Excel, Google Sheets or a web page and get a clean Markdown table. Plus formatting, transpose, a size picker and CSV in and out. | [Release](https://github.com/erencanucarr/ecu-tables/releases/latest) |
 
-## ❄️ NixOS
+And two themes to go with them:
+
+| Theme | Look |
+| --- | --- |
+| **[Ecu Slate](https://github.com/erencanucarr/ecu-slate)** | Cool blue-grey with a light twin: the editor sits as an inset panel with hairline edges, and callouts are drawn in detail. |
+| **[Ecu Dot](https://github.com/erencanucarr/ecu-dot)** | Monochrome, dot-matrix headings and one red accent. |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nixos-dark.svg">
+  <img src="assets/nixos-light.svg" alt="NixOS" width="100%">
+</picture>
 
 My desktop runs NixOS, so anything I fix for it ends up as a flake others can import.
 
@@ -65,7 +69,10 @@ My desktop runs NixOS, so anything I fix for it ends up as a flake others can im
 | **[arctis-chatmix.nix](https://github.com/erencanucarr/arctis-chatmix.nix)** | Makes the ChatMix wheel of the SteelSeries Arctis 7+ work on Linux with PipeWire game/chat outputs, plus battery level. [Write-up](https://erencan.me/thoughts/arctis-7-plus-chatmix-on-linux). |
 | **[nixos](https://github.com/erencanucarr/nixos)** | My flake-based NixOS + Home Manager configuration: Hyprland, Quickshell, one colour palette for everything, encrypted DNS and Tailscale. |
 
-## ✍️ Latest writing
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writing-dark.svg">
+  <img src="assets/writing-light.svg" alt="Latest writing" width="100%">
+</picture>
 
 - **[Making the Arctis 7+ ChatMix Wheel Work on Linux](https://erencan.me/thoughts/arctis-7-plus-chatmix-on-linux)**: reading the battery, finding the wheel's reports and turning it into a working game/chat mixer. *(nov 2026)*
 - **[Tailscale as a Convenience Layer](https://erencan.me/thoughts/tailscale-as-a-convenience-layer)**: what it makes easier, and why it still isn't the only way in. *(nov 2026)*
@@ -74,9 +81,12 @@ My desktop runs NixOS, so anything I fix for it ends up as a flake others can im
 
 → more at [erencan.me/thoughts](https://erencan.me/thoughts)
 
-## 🧰 Daily toolbox
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <img src="assets/toolbox-light.svg" alt="Daily toolbox" width="100%">
+</picture>
 
-**Systems & infra**
+`SYSTEMS & INFRA`
 ![Linux](https://img.shields.io/badge/Linux-1a1b26?style=flat-square&logo=linux&logoColor=FCC624)
 ![NixOS](https://img.shields.io/badge/NixOS-1a1b26?style=flat-square&logo=nixos&logoColor=7EBAE4)
 ![Proxmox](https://img.shields.io/badge/Proxmox-1a1b26?style=flat-square&logo=proxmox&logoColor=E57000)
@@ -87,7 +97,7 @@ My desktop runs NixOS, so anything I fix for it ends up as a flake others can im
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-1a1b26?style=flat-square&logo=cloudflare&logoColor=F38020)
 ![Tailscale](https://img.shields.io/badge/Tailscale-1a1b26?style=flat-square&logo=tailscale&logoColor=white)
 
-**Languages**
+`LANGUAGES`
 ![Bash](https://img.shields.io/badge/Bash-1a1b26?style=flat-square&logo=gnubash&logoColor=4EAA25)
 ![Nix](https://img.shields.io/badge/Nix-1a1b26?style=flat-square&logo=nixos&logoColor=7EBAE4)
 ![Go](https://img.shields.io/badge/Go-1a1b26?style=flat-square&logo=go&logoColor=00ADD8)
@@ -96,11 +106,15 @@ My desktop runs NixOS, so anything I fix for it ends up as a flake others can im
 ![C](https://img.shields.io/badge/C-1a1b26?style=flat-square&logo=c&logoColor=A8B9CC)
 ![MariaDB](https://img.shields.io/badge/MariaDB-1a1b26?style=flat-square&logo=mariadb&logoColor=white)
 
-## 📫 Say hello
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+  <img src="assets/hello-light.svg" alt="Say hello" width="100%">
+</picture>
 
 I'm always happy to talk about **privacy, open source and distributed systems**, or just to say hi.
 Drop a line at **[hi@erencan.me](mailto:hi@erencan.me)** or find me on **[LinkedIn](https://linkedin.com/in/erencanucar)**.
 
-<div align="center">
-<sub>think simple and do it.</sub>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="think simple and do it." width="100%">
+</picture>
