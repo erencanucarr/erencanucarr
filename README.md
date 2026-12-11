@@ -24,7 +24,7 @@ I keep servers, mail gateways and networks running, and when I catch myself doin
 | --- | --- | --- |
 | **[Prune](https://github.com/erencanucarr/prune)** | Strips tracking parameters from links before they leave your browser. A Manifest V3 successor to ClearURLs, with [self-hosted rules](https://github.com/erencanucarr/prune-rules). | JS · Python |
 | **[WHOIZ](https://whoiz.tr)** | A WHOIS system. Query everything. | Web |
-| **[HellSync](https://github.com/erencanucarr/Hell-Sync)** | Self-hosted bookmark & history sync for Chromium browsers: your server, your data, with backups. | JS · PHP |
+| **[Mimir](https://github.com/erencanucarr/mimir)** | Self-hosted bookmark, history and tab sync for the Helium browser: a dashboard, bookmark versions and a guard against mass deletes. | Go · JS |
 | **[Ramnesia](https://github.com/erencanucarr/ramnesia)** | Chrome extension that puts idle tabs to sleep on your rules (per-site timers, locks, RAM-pressure mode) and shows how much memory you got back. | JS |
 | **[DNSRator](https://github.com/erencanucarr/dnsrator)** | DNS lookup extension for Chrome ([Firefox build](https://github.com/erencanucarr/dnsrator-firefox)). | JS |
 | **[Server IP](https://github.com/erencanucarr/serverip)** | Chrome extension that shows the server IP (or your alias for it) of the site you are on. | JS |
