@@ -5,10 +5,10 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/erencan.me-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://erencan.me)
+[![Website](https://img.shields.io/badge/erencan.dev-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://erencan.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/erencanucar)
-[![Email](https://img.shields.io/badge/hi@erencan.me-000000?style=flat-square&logo=maildotru&logoColor=white)](mailto:hi@erencan.me)
-[![RSS](https://img.shields.io/badge/RSS-000000?style=flat-square&logo=rss&logoColor=white)](https://erencan.me/index.xml)
+[![Email](https://img.shields.io/badge/hi@erencan.dev-000000?style=flat-square&logo=maildotru&logoColor=white)](mailto:hi@erencan.dev)
+[![RSS](https://img.shields.io/badge/RSS-000000?style=flat-square&logo=rss&logoColor=white)](https://erencan.dev/index.xml)
 
 </div>
 
