@@ -13,7 +13,7 @@
 </div>
 
 
-I keep servers, mail gateways and networks running, and when I catch myself doing the same task twice, I turn it into a tool. Most of those tools end up here as open source on GitHub. I write about the problems behind them at **[erencan.me](https://erencan.me)**.
+I keep servers, mail gateways and networks running, and when I catch myself doing the same task twice, I turn it into a tool. Most of those tools end up here as open source on GitHub. I write about the problems behind them at **[erencan.dev](https://erencan.dev)**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/built-dark.svg">
@@ -66,7 +66,7 @@ My desktop runs NixOS, so anything I fix for it ends up as a flake others can im
 | Project | What it does |
 | --- | --- |
 | **[flea.nix](https://github.com/erencanucarr/flea.nix)** | [Flea](https://github.com/thisisgm/flea), the fast graphical file manager from Omarchy, on NixOS: package, NixOS and Home Manager modules, default file manager and file picker, and an optional graphite look. |
-| **[arctis-chatmix.nix](https://github.com/erencanucarr/arctis-chatmix.nix)** | Makes the ChatMix wheel of the SteelSeries Arctis 7+ work on Linux with PipeWire game/chat outputs, plus battery level. [Write-up](https://erencan.me/thoughts/arctis-7-plus-chatmix-on-linux). |
+| **[arctis-chatmix.nix](https://github.com/erencanucarr/arctis-chatmix.nix)** | Makes the ChatMix wheel of the SteelSeries Arctis 7+ work on Linux with PipeWire game/chat outputs, plus battery level. [Write-up](https://erencan.dev/thoughts/arctis-7-plus-chatmix-on-linux). |
 | **[nixos](https://github.com/erencanucarr/nixos)** | My flake-based NixOS + Home Manager configuration: Hyprland, Quickshell, one colour palette for everything, encrypted DNS and Tailscale. |
 
 <picture>
@@ -74,12 +74,12 @@ My desktop runs NixOS, so anything I fix for it ends up as a flake others can im
   <img src="assets/writing-light.svg" alt="Latest writing" width="100%">
 </picture>
 
-- **[Making the Arctis 7+ ChatMix Wheel Work on Linux](https://erencan.me/thoughts/arctis-7-plus-chatmix-on-linux)**: reading the battery, finding the wheel's reports and turning it into a working game/chat mixer. *(nov 2026)*
-- **[Tailscale as a Convenience Layer](https://erencan.me/thoughts/tailscale-as-a-convenience-layer)**: what it makes easier, and why it still isn't the only way in. *(nov 2026)*
-- **[On Over-Engineering](https://erencan.me/thoughts/on-over-engineering)**: why the simplest thing that works is usually the right thing. *(oct 2026)*
-- **[Why I Built PMGSuite for Proxmox Mail Gateway](https://erencan.me/thoughts/why-i-built-pmgsuite-for-proxmox-mail-gateway)**: turning repeated mail gateway chores into one toolkit. *(aug 2026)*
+- **[Making the Arctis 7+ ChatMix Wheel Work on Linux](https://erencan.dev/thoughts/arctis-7-plus-chatmix-on-linux)**: reading the battery, finding the wheel's reports and turning it into a working game/chat mixer. *(nov 2026)*
+- **[Tailscale as a Convenience Layer](https://erencan.dev/thoughts/tailscale-as-a-convenience-layer)**: what it makes easier, and why it still isn't the only way in. *(nov 2026)*
+- **[On Over-Engineering](https://erencan.dev/thoughts/on-over-engineering)**: why the simplest thing that works is usually the right thing. *(oct 2026)*
+- **[Why I Built PMGSuite for Proxmox Mail Gateway](https://erencan.dev/thoughts/why-i-built-pmgsuite-for-proxmox-mail-gateway)**: turning repeated mail gateway chores into one toolkit. *(aug 2026)*
 
-→ more at [erencan.me/thoughts](https://erencan.me/thoughts)
+→ more at [erencan.dev/thoughts](https://erencan.dev/thoughts)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
@@ -112,7 +112,7 @@ My desktop runs NixOS, so anything I fix for it ends up as a flake others can im
 </picture>
 
 I'm always happy to talk about **privacy, open source and distributed systems**, or just to say hi.
-Drop a line at **[hi@erencan.me](mailto:hi@erencan.me)** or find me on **[LinkedIn](https://linkedin.com/in/erencanucar)**.
+Drop a line at **[hi@erencan.dev](mailto:hi@erencan.dev)** or find me on **[LinkedIn](https://linkedin.com/in/erencanucar)**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
